@@ -45,7 +45,6 @@ Dans Google Colab : sélectionner Exécution → Tout exécuter.
 1. Production électrique : la puissance installée et la production électrique présentent une forte corrélation positive de 0,854.
 2. Données manquantes : sur 34 936 centrales, 9 659 disposent d’une production renseignée, soit 27,65 % des données.
 3. Centrales les plus puissantes : Three Gorges Dam, en Chine, arrive en tête avec une puissance installée de 22 500 MW.
-
 ![Matrice de corrélation entre les caractéristiques des centrales électriques](figures/matrice_correlation.png)
 
 *Lecture de la figure.*
