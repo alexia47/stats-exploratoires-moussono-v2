@@ -37,8 +37,7 @@ pip install -r requirements.txt
 
 Ouvrir ensuite le notebook notebooks/Analyse_exploratoire_centrales_electriques.ipynb dans Google Colab ou Jupyter Notebook, puis exécuter toutes les cellules.
 Dans Google Colab : sélectionner Exécution → Tout exécuter.
-<text color="secondary" size="xs">Ce sont trois accents graves (touche située généralement sous Échap).</text>
-</box>
+
 
 ## Résultats clés
 
