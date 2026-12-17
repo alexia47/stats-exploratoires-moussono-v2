@@ -14,57 +14,57 @@ MODE D'EMPLOI DU MODÈLE : supprimez ce bloc quand votre README est rempli.
    Les figures à montrer ici s'enregistrent dans figures/ avec sauver_figure(fig, "nom") dans le notebook.
 -->
 
-# Titre de votre projet
+# Titre de votre projet: Analyse exploratoire des centrales électriques dans le monde
 
-**Équipe :** Prénom Nom, Prénom Nom · Statistiques exploratoires · *date*
+**Équipe :** Alexia MOUSSONO · Statistiques exploratoires · Décembre 2026
 
-**Jeu de données :** *nom du jeu* ([fiche](catalogue/nom_du_jeu/FICHE.md))
+**Jeu de données :** centrales électriques mondiales(http://catalogue/centrales/FICHE.md) 
 
 ## Question
 
-*En deux ou trois phrases : ce que vous avez voulu savoir, et vos questions de départ.*
+J’ai voulu comprendre comment les centrales électriques sont réparties dans le monde et quelles sont les principales sources d’énergie utilisées. Quelles centrales possèdent les puissances installées les plus élevées ? Existe-t-il une relation entre la puissance installée d’une centrale et sa production électrique annuelle ?.
 
 ## Jeu de données
 
-*Une ou deux phrases : source, licence, ce que représente une ligne, combien de lignes vous avez gardées après la préparation.*
+Le jeu de données provient de la Global Power Plant Database, publiée par le World Resources Institute (WRI), sous licence CC BY 4.0. Chaque ligne représente une centrale électrique et, après préparation, nous avons conservé 34 936 lignes sur les 34 936 centrales du fichier préparé.
 
 ## Reproduire l'analyse
 
 ```bash
-git clone https://github.com/<pseudo>/stats-exploratoires-nom1-nom2.git
-cd stats-exploratoires-nom1-nom2
+git clone https://github.com/alexia47/stats-exploratoires-moussono-v2.git
+cd stats-exploratoires-moussono-v2
 pip install -r requirements.txt
-jupyter lab notebooks/analyse.ipynb
-```
 
-Puis, dans Jupyter : *Noyau → Redémarrer et tout exécuter*.
+Ouvrir ensuite le notebook notebooks/Analyse_exploratoire_centrales_electriques.ipynb dans Google Colab ou Jupyter Notebook, puis exécuter toutes les cellules.
+Dans Google Colab : sélectionner Exécution → Tout exécuter.
 
 ## Résultats clés
 
 *3 résultats, chacun avec son chiffre. Une figure, suivie d'une phrase de lecture.*
 
-1. 
-2. 
-3. 
+1. Production électrique : la puissance installée et la production électrique présentent une forte corrélation positive de 0,854.
+2. Données manquantes : sur 34 936 centrales, 9 659 disposent d’une production renseignée, soit 27,65 % des données.
+3. Centrales les plus puissantes : Three Gorges Dam, en Chine, arrive en tête avec une puissance installée de 22 500 MW.
 
-![Titre de la figure](figures/nom_de_la_figure.png)
+
+[Matrice de corrélation entre les caractéristiques des centrales électriques](figures/matrice_correlation.png)
 
 *Lecture de la figure.*
 
 ## Limites
 
-- 
-- 
+- Certaines centrales ne disposent pas de données de production électrique pour 2019.
+- Les valeurs manquantes limitent certaines comparaisons entre les centrales.
 
 ## Répartition du travail
 
-*En équipe : qui a fait quoi (parties du notebook, README, relecture). Chacun doit pouvoir expliquer tout le notebook.*
+Projet réalisé individuellement par Alexia MOUSSONO. J'ai réalisé la préparation des données, l'analyse exploratoire, les visualisations et la rédaction du README.
 
 ## Usage de l'IA
 
-*Outils utilisés (ChatGPT, Claude, Copilot…), ce que vous leur avez demandé, pour quelle partie, et ce que vous avez gardé ou modifié. Si vous n'en avez pas utilisé, écrivez-le.*
+ChatGPT a été utilisé pour aider à comprendre certaines étapes de l'analyse
 
 ## Sources
 
-- Données : *la citation donnée en bas de la fiche du jeu*
-- Code repris d'un site ou d'un tutoriel : *lien, et partie du notebook concernée*
+- Données : Global Power Plant Database, World Resources Institute (WRI), licence CC BY 4.0.
+- Code : Python, Pandas, Matplotlib et Seaborn.
