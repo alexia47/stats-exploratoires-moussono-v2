@@ -46,7 +46,7 @@ Dans Google Colab : sélectionner Exécution → Tout exécuter.
 3. Centrales les plus puissantes : Three Gorges Dam, en Chine, arrive en tête avec une puissance installée de 22 500 MW.
 
 
-![Matrice de corrélation](./figures/matrice_correlation.png)
+![Matrice de corrélation](figures/matrice_correlation.png)
 
 *Lecture de la figure.*
 
