@@ -45,7 +45,8 @@ Dans Google Colab : sélectionner Exécution → Tout exécuter.
 2. Données manquantes : sur 34 936 centrales, 9 659 disposent d’une production renseignée, soit 27,65 % des données.
 3. Centrales les plus puissantes : Three Gorges Dam, en Chine, arrive en tête avec une puissance installée de 22 500 MW.
 
-![Matrice de corrélation](figures/matrice_correlation.png)
+
+![Matrice de corrélation](./figures/matrice_correlation.png)
 
 *Lecture de la figure.*
 
