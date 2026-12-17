@@ -48,7 +48,13 @@ Dans Google Colab : sélectionner Exécution → Tout exécuter.
 
 ![Matrice de corrélation](figures/matrice_correlation.png)
 
-*Lecture de la figure.*
+La matrice de corrélation montre une forte relation positive entre la puissance installée et la production électrique de 2019 (0,85). Cela signifie que les centrales ayant une puissance installée élevée produisent généralement davantage d’électricité.
+
+On observe également une forte corrélation entre la production électrique de 2019 et la production estimée de 2017 (0,93).
+
+En revanche, la latitude, la longitude et l’année de mise en service présentent des corrélations faibles avec la plupart des autres variables.
+
+Cette analyse permet de constater que la puissance installée est un facteur important pour expliquer la production électrique des centrales.
 
 ## Limites
 
