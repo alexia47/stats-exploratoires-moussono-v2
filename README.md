@@ -34,7 +34,7 @@ Le jeu de données provient de la Global Power Plant Database, publiée par le W
 git clone https://github.com/alexia47/stats-exploratoires-moussono-v2.git
 cd stats-exploratoires-moussono-v2
 pip install -r requirements.txt
-
+```
 Ouvrir ensuite le notebook notebooks/Analyse_exploratoire_centrales_electriques.ipynb dans Google Colab ou Jupyter Notebook, puis exécuter toutes les cellules.
 Dans Google Colab : sélectionner Exécution → Tout exécuter.
 
